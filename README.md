@@ -16,7 +16,7 @@
 
 Desenvolvedor de Software Full Stack com **mais de 4 anos de atuação prática** projetando e entregando ecossistemas digitais de alto desempenho, baixa latência e foco em produto.
 
-- 🎓 Cursando **Análise e Desenvolvimento de Sistemas** na **Faculdade SENAI Fatesg**.
+- 🎓 Formado em: **Análise e Desenvolvimento de Sistemas** na **Faculdade SENAI Fatesg**.
 - 🚀 Especialista em **Streaming WebRTC P2P (<300ms a 1080p60)**, WebSockets e sistemas multimídia em tempo real.
 - 🧠 Pesquisa e aplicação de **IA & Visão Computacional** com **PyTorch**, **Diffusers (Text-to-Video)**, **Real-ESRGAN** e **FastAPI**.
 - 💼 Arquitetura de plataformas **SaaS comerciais**, automações com a API Baileys (WhatsApp) e checkouts instantâneos com PIX.
