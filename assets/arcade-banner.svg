@@ -1,0 +1,87 @@
+<svg width="960" height="240" viewBox="0 0 960 240" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <style>
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes shipMove {
+      0%, 100% { transform: translateX(340px); }
+      35% { transform: translateX(580px); }
+      70% { transform: translateX(420px); }
+    }
+    @keyframes laserFire {
+      0% { transform: translateY(0px); opacity: 1; }
+      100% { transform: translateY(-145px); opacity: 0.15; }
+    }
+    @keyframes fall1 {
+      0% { transform: translateY(-30px); }
+      100% { transform: translateY(190px); }
+    }
+    @keyframes blinkCta {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    .ship { animation: shipMove 6s ease-in-out infinite; }
+    .laser-a { animation: laserFire 0.7s linear infinite; }
+    .laser-b { animation: laserFire 0.7s linear infinite 0.35s; }
+    .rock-1 { animation: fall1 4.5s linear infinite; }
+    .rock-2 { animation: fall1 5.2s linear infinite 1.2s; }
+    .rock-3 { animation: fall1 3.8s linear infinite 0.6s; }
+    .rock-4 { animation: fall1 4.8s linear infinite 2.1s; }
+    .cta-blink { animation: blinkCta 1.6s ease-in-out infinite; }
+  </style>
+
+  <rect width="960" height="240" rx="10" fill="#060912"/>
+  <rect x="1" y="1" width="958" height="238" rx="9" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Stars -->
+  <rect x="70" y="34" width="2" height="2" fill="#8b949e"/>
+  <rect x="190" y="88" width="2" height="2" fill="#c9d1d9"/>
+  <rect x="310" y="42" width="2" height="2" fill="#6e7681"/>
+  <rect x="670" y="54" width="2" height="2" fill="#c9d1d9"/>
+  <rect x="820" y="96" width="2" height="2" fill="#8b949e"/>
+  <rect x="890" y="38" width="2" height="2" fill="#58a6ff"/>
+
+  <!-- HUD -->
+  <text x="20" y="28" fill="#e6edf3" font-size="13" font-weight="700" class="font-mono">TECH STORM · ANGRY DEV · CAT SNAKE</text>
+  <text x="940" y="28" text-anchor="end" fill="#e3b341" font-size="12" font-weight="700" class="font-mono">COMBO x6 · WAVE 4</text>
+
+  <!-- Falling Techs & Bugs -->
+  <g class="rock-1">
+    <rect x="250" y="20" width="64" height="32" fill="#1c2333" stroke="#3fb950" stroke-width="2"/>
+    <text x="282" y="40" text-anchor="middle" fill="#f0f6fc" font-size="11" font-weight="700" class="font-mono">Node</text>
+  </g>
+  <g class="rock-2">
+    <rect x="430" y="10" width="68" height="32" fill="#1c2333" stroke="#e3b341" stroke-width="2"/>
+    <text x="464" y="30" text-anchor="middle" fill="#f0f6fc" font-size="11" font-weight="700" class="font-mono">AWS</text>
+  </g>
+  <g class="rock-3">
+    <rect x="575" y="18" width="30" height="22" fill="#2ea043"/>
+    <rect x="581" y="24" width="4" height="4" fill="#060912"/>
+    <rect x="595" y="24" width="4" height="4" fill="#060912"/>
+    <text x="590" y="14" text-anchor="middle" fill="#ff7b72" font-size="9" font-weight="700" class="font-mono">BUG 500</text>
+  </g>
+  <g class="rock-4">
+    <rect x="720" y="14" width="68" height="32" fill="#1c2333" stroke="#58a6ff" stroke-width="2"/>
+    <text x="754" y="34" text-anchor="middle" fill="#f0f6fc" font-size="11" font-weight="700" class="font-mono">React</text>
+  </g>
+
+  <!-- Player Ship & Twin Lasers -->
+  <g class="ship">
+    <g class="laser-a">
+      <rect x="-8" y="168" width="4" height="12" fill="#79c0ff"/>
+      <rect x="4" y="168" width="4" height="12" fill="#79c0ff"/>
+    </g>
+    <g class="laser-b">
+      <rect x="-8" y="168" width="4" height="12" fill="#fde047"/>
+      <rect x="4" y="168" width="4" height="12" fill="#fde047"/>
+    </g>
+    <rect x="-3" y="176" width="6" height="6" fill="#c9d1d9"/>
+    <rect x="-7" y="182" width="14" height="10" fill="#58a6ff"/>
+    <rect x="-15" y="192" width="30" height="7" fill="#c9d1d9"/>
+    <rect x="-15" y="199" width="7" height="5" fill="#1f6feb"/>
+    <rect x="8" y="199" width="7" height="5" fill="#1f6feb"/>
+    <rect x="-3" y="200" width="6" height="7" fill="#f97316"/>
+  </g>
+
+  <!-- Center Play CTA Pill -->
+  <rect x="290" y="98" width="380" height="42" rx="8" fill="#0d1117" fill-opacity="0.92" stroke="#388bfd" stroke-width="2"/>
+  <text x="480" y="124" text-anchor="middle" fill="#58a6ff" font-size="13" font-weight="700" class="font-mono cta-blink">CLIQUE PARA JOGAR NO ARCADE AO VIVO ↗</text>
+</svg>
