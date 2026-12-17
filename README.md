@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header-banner.svg" alt="Tharlion Rodrigues de França — Desenvolvedor Full Stack Sênior & Software Engineer" width="100%" />
+  <img src="./assets/header-banner.svg?v=2" alt="Tharlion Rodrigues de França — Desenvolvedor Full Stack Sênior & Software Engineer" width="100%" />
 </div>
 
 <br/>
